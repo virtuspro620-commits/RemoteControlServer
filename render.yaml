@@ -1,0 +1,9 @@
+
+services:
+  - type: web
+    name: remote-control-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
